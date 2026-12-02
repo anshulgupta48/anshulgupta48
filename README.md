@@ -24,10 +24,10 @@
 ### Blogs posts:
 
 <!-- BLOG-POST-LIST:START -->
+- [Public vs Private IP Addresses: Why Does Your IP Keep Changing?](https://medium.com/@anshulgupta48/public-vs-private-ip-addresses-why-does-your-ip-keep-changing-1942cd7a3acb?source=rss-5525767b4270------2)
 - [Optimistic UI &amp; React useOptimistic Hook: Make Your Applications Feel Faster](https://medium.com/@anshulgupta48/optimistic-ui-react-useoptimistic-hook-make-your-applications-feel-faster-c57ec64fdfaa?source=rss-5525767b4270------2)
 - [Database Internals: Why DELETE Doesn’t Actually Delete Your Data &lpar;And Can You Recover It?&rpar;](https://medium.com/@anshulgupta48/database-internals-why-delete-doesnt-actually-delete-your-data-and-can-you-recover-it-04b996d5c0b5?source=rss-5525767b4270------2)
 - [How Do Ad Blockers Work? Understanding Browser Internals, Network Filtering &amp; Interview Questions](https://medium.com/@anshulgupta48/how-do-ad-blockers-work-understanding-browser-internals-network-filtering-interview-questions-53d21e2f6c7a?source=rss-5525767b4270------2)
-- [Database Internals Explained: How SQL Queries Actually Work &lpar;NULL, WHERE, ORDER BY, Indexes &amp; More&rpar;](https://medium.com/@anshulgupta48/database-internals-explained-how-sql-queries-actually-work-null-where-order-by-indexes-more-b61961054e88?source=rss-5525767b4270------2)
 <!-- BLOG-POST-LIST:END -->
 
 <h3 align="left">Connect with me:</h3>
