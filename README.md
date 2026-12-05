@@ -24,10 +24,10 @@
 ### Blogs posts:
 
 <!-- BLOG-POST-LIST:START -->
+- [Write-Ahead Log &lpar;WAL&rpar; &amp; Replication Lag: How Databases Handle Consistency at Scale](https://medium.com/@anshulgupta48/write-ahead-log-wal-replication-lag-how-databases-handle-consistency-at-scale-2bb1ff11c3f2?source=rss-5525767b4270------2)
 - [Why Does Uber Show ₹360 on iPhone but ₹310 on Android? The Engineering Behind Dynamic Pricing](https://medium.com/@anshulgupta48/why-does-uber-show-360-on-iphone-but-310-on-android-the-engineering-behind-dynamic-pricing-a4b04260bb23?source=rss-5525767b4270------2)
 - [Public vs Private IP Addresses: Why Does Your IP Keep Changing?](https://medium.com/@anshulgupta48/public-vs-private-ip-addresses-why-does-your-ip-keep-changing-1942cd7a3acb?source=rss-5525767b4270------2)
 - [Optimistic UI &amp; React useOptimistic Hook: Make Your Applications Feel Faster](https://medium.com/@anshulgupta48/optimistic-ui-react-useoptimistic-hook-make-your-applications-feel-faster-c57ec64fdfaa?source=rss-5525767b4270------2)
-- [Database Internals: Why DELETE Doesn’t Actually Delete Your Data &lpar;And Can You Recover It?&rpar;](https://medium.com/@anshulgupta48/database-internals-why-delete-doesnt-actually-delete-your-data-and-can-you-recover-it-04b996d5c0b5?source=rss-5525767b4270------2)
 <!-- BLOG-POST-LIST:END -->
 
 <h3 align="left">Connect with me:</h3>
