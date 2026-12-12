@@ -24,10 +24,10 @@
 ### Blogs posts:
 
 <!-- BLOG-POST-LIST:START -->
+- [How Hotstar Shows Video Thumbnails While Scrubbing: Sprite Sheets, WebVTT &amp; The Technology Behind…](https://medium.com/@anshulgupta48/how-hotstar-shows-video-thumbnails-while-scrubbing-sprite-sheets-webvtt-the-technology-behind-9cbc054d1e04?source=rss-5525767b4270------2)
 - [HTTPS Is Not Dead, But Is Our Encryption Ready for AI?](https://medium.com/@anshulgupta48/https-is-not-dead-but-is-our-encryption-ready-for-ai-7495b670f47f?source=rss-5525767b4270------2)
 - [Write-Ahead Log &lpar;WAL&rpar; &amp; Replication Lag: How Databases Handle Consistency at Scale](https://medium.com/@anshulgupta48/write-ahead-log-wal-replication-lag-how-databases-handle-consistency-at-scale-2bb1ff11c3f2?source=rss-5525767b4270------2)
 - [Why Does Uber Show ₹360 on iPhone but ₹310 on Android? The Engineering Behind Dynamic Pricing](https://medium.com/@anshulgupta48/why-does-uber-show-360-on-iphone-but-310-on-android-the-engineering-behind-dynamic-pricing-a4b04260bb23?source=rss-5525767b4270------2)
-- [Public vs Private IP Addresses: Why Does Your IP Keep Changing?](https://medium.com/@anshulgupta48/public-vs-private-ip-addresses-why-does-your-ip-keep-changing-1942cd7a3acb?source=rss-5525767b4270------2)
 <!-- BLOG-POST-LIST:END -->
 
 <h3 align="left">Connect with me:</h3>
