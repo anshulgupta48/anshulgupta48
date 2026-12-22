@@ -24,10 +24,10 @@
 ### Blogs posts:
 
 <!-- BLOG-POST-LIST:START -->
+- [.npmignore vs .gitignore: What’s the Difference? &lpar;With Interview Questions&rpar;](https://medium.com/@anshulgupta48/npmignore-vs-gitignore-whats-the-difference-with-interview-questions-fa0eed5ceab1?source=rss-5525767b4270------2)
+- [SSH Explained: How It Works, Why Developers Use It for Git, and the Quantum Security Threat](https://medium.com/@anshulgupta48/ssh-explained-how-it-works-why-developers-use-it-for-git-and-the-quantum-security-threat-86e7e069d394?source=rss-5525767b4270------2)
 - [ACID Properties Explained: SQL vs NoSQL, Database Selection &amp; Common Interview Questions](https://medium.com/@anshulgupta48/acid-properties-explained-sql-vs-nosql-database-selection-common-interview-questions-4c30055b7bcd?source=rss-5525767b4270------2)
 - [CrowdStrike Outage Explained: How a 20 vs 21 Input Mismatch Crashed 8.5 Million Windows Devices](https://medium.com/@anshulgupta48/crowdstrike-outage-explained-how-a-20-vs-21-input-mismatch-crashed-8-5-million-windows-devices-ac320b6e4a0d?source=rss-5525767b4270------2)
-- [Which Database Should You Choose?](https://medium.com/@anshulgupta48/which-database-should-you-choose-0e33a06ab1c8?source=rss-5525767b4270------2)
-- [GitLab Deleted Its Production Database by Mistake: A 6-Hour Backup Saved It &lpar;And What Every…](https://medium.com/@anshulgupta48/gitlab-deleted-its-production-database-by-mistake-a-6-hour-backup-saved-it-and-what-every-90ef04488ea1?source=rss-5525767b4270------2)
 <!-- BLOG-POST-LIST:END -->
 
 <h3 align="left">Connect with me:</h3>
