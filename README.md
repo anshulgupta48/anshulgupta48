@@ -24,10 +24,10 @@
 ### Blogs posts:
 
 <!-- BLOG-POST-LIST:START -->
+- [API Lifecycle Explained: From Design to Deprecation &lpar;With Interview Questions&rpar;](https://medium.com/@anshulgupta48/api-lifecycle-explained-from-design-to-deprecation-with-interview-questions-1d2fb3c208a5?source=rss-5525767b4270------2)
+- [package.json vs package-lock.json: What’s the Difference? &lpar;With Interview Questions&rpar;](https://medium.com/@anshulgupta48/package-json-vs-package-lock-json-whats-the-difference-with-interview-questions-c22ddc7b6459?source=rss-5525767b4270------2)
 - [.npmignore vs .gitignore: What’s the Difference? &lpar;With Interview Questions&rpar;](https://medium.com/@anshulgupta48/npmignore-vs-gitignore-whats-the-difference-with-interview-questions-fa0eed5ceab1?source=rss-5525767b4270------2)
 - [SSH Explained: How It Works, Why Developers Use It for Git, and the Quantum Security Threat](https://medium.com/@anshulgupta48/ssh-explained-how-it-works-why-developers-use-it-for-git-and-the-quantum-security-threat-86e7e069d394?source=rss-5525767b4270------2)
-- [ACID Properties Explained: SQL vs NoSQL, Database Selection &amp; Common Interview Questions](https://medium.com/@anshulgupta48/acid-properties-explained-sql-vs-nosql-database-selection-common-interview-questions-4c30055b7bcd?source=rss-5525767b4270------2)
-- [CrowdStrike Outage Explained: How a 20 vs 21 Input Mismatch Crashed 8.5 Million Windows Devices](https://medium.com/@anshulgupta48/crowdstrike-outage-explained-how-a-20-vs-21-input-mismatch-crashed-8-5-million-windows-devices-ac320b6e4a0d?source=rss-5525767b4270------2)
 <!-- BLOG-POST-LIST:END -->
 
 <h3 align="left">Connect with me:</h3>
