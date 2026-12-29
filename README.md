@@ -24,10 +24,10 @@
 ### Blogs posts:
 
 <!-- BLOG-POST-LIST:START -->
+- [npm vs npx: What’s the Difference? Understanding Create React App &lpar;With Interview Questions&rpar;](https://medium.com/@anshulgupta48/npm-vs-npx-whats-the-difference-understanding-create-react-app-with-interview-questions-fc0f289b87fe?source=rss-5525767b4270------2)
 - [Encryption vs Hashing: What’s the Difference? &lpar;With Real-World Examples &amp; Interview Questions&rpar;](https://medium.com/@anshulgupta48/encryption-vs-hashing-whats-the-difference-with-real-world-examples-interview-questions-c2151ea8a233?source=rss-5525767b4270------2)
 - [API Request Lifecycle Explained: What Happens Behind Every API Call?](https://medium.com/@anshulgupta48/api-request-lifecycle-explained-what-happens-behind-every-api-call-19139e1744cf?source=rss-5525767b4270------2)
 - [API Lifecycle Explained: From Design to Deprecation &lpar;With Interview Questions&rpar;](https://medium.com/@anshulgupta48/api-lifecycle-explained-from-design-to-deprecation-with-interview-questions-1d2fb3c208a5?source=rss-5525767b4270------2)
-- [package.json vs package-lock.json: What’s the Difference? &lpar;With Interview Questions&rpar;](https://medium.com/@anshulgupta48/package-json-vs-package-lock-json-whats-the-difference-with-interview-questions-c22ddc7b6459?source=rss-5525767b4270------2)
 <!-- BLOG-POST-LIST:END -->
 
 <h3 align="left">Connect with me:</h3>
