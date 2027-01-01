@@ -24,10 +24,10 @@
 ### Blogs posts:
 
 <!-- BLOG-POST-LIST:START -->
+- [Git Merge vs Git Rebase: What’s the Difference? &lpar;With Practical Examples &amp; Interview Questions&rpar;](https://medium.com/@anshulgupta48/git-merge-vs-git-rebase-whats-the-difference-with-practical-examples-interview-questions-b76714d834d0?source=rss-5525767b4270------2)
+- [Git Fetch vs Git Pull: What’s the Difference? &lpar;With Examples &amp; Interview Questions&rpar;](https://medium.com/@anshulgupta48/git-fetch-vs-git-pull-whats-the-difference-with-examples-interview-questions-02086029a6fe?source=rss-5525767b4270------2)
 - [npm vs npx: What’s the Difference? Understanding Create React App &lpar;With Interview Questions&rpar;](https://medium.com/@anshulgupta48/npm-vs-npx-whats-the-difference-understanding-create-react-app-with-interview-questions-fc0f289b87fe?source=rss-5525767b4270------2)
 - [Encryption vs Hashing: What’s the Difference? &lpar;With Real-World Examples &amp; Interview Questions&rpar;](https://medium.com/@anshulgupta48/encryption-vs-hashing-whats-the-difference-with-real-world-examples-interview-questions-c2151ea8a233?source=rss-5525767b4270------2)
-- [API Request Lifecycle Explained: What Happens Behind Every API Call?](https://medium.com/@anshulgupta48/api-request-lifecycle-explained-what-happens-behind-every-api-call-19139e1744cf?source=rss-5525767b4270------2)
-- [API Lifecycle Explained: From Design to Deprecation &lpar;With Interview Questions&rpar;](https://medium.com/@anshulgupta48/api-lifecycle-explained-from-design-to-deprecation-with-interview-questions-1d2fb3c208a5?source=rss-5525767b4270------2)
 <!-- BLOG-POST-LIST:END -->
 
 <h3 align="left">Connect with me:</h3>
